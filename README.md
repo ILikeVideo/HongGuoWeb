@@ -1,12 +1,12 @@
-# 红果WEB
+# 红果Web
 
 <!-- hongguo-platform-navigation:start -->
-| 选择终端 | 浏览器／操作系统与安装方式 |
-|---|---|
-| [红果WEB](https://github.com/ILikeVideo/HongGuoWeb) | [Chrome](https://ilikevideo.github.io/HongGuoWeb/#chrome) · [Edge](https://ilikevideo.github.io/HongGuoWeb/#edge) · [360 浏览器](https://ilikevideo.github.io/HongGuoWeb/#browser-360) · [QQ 浏览器](https://ilikevideo.github.io/HongGuoWeb/#qq) · [UC 电脑版](https://ilikevideo.github.io/HongGuoWeb/#uc) · [星愿浏览器](https://ilikevideo.github.io/HongGuoWeb/#twinkstar) |
-| [红果PC](https://github.com/ILikeVideo/HongGuoPC) | [Windows](https://ilikevideo.github.io/HongGuoPC/#windows) · [macOS · Apple 芯片](https://ilikevideo.github.io/HongGuoPC/#macos) · [macOS · Intel](https://ilikevideo.github.io/HongGuoPC/#macos) · [Ubuntu](https://ilikevideo.github.io/HongGuoPC/#ubuntu) |
-| [红果移动版](https://github.com/ILikeVideo/HongGuoMobile) | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) |
-| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) |
+| 选择终端 | 描述 | 浏览器／操作系统与安装方式 |
+|---|---|---|
+| [红果Web](https://github.com/ILikeVideo/HongGuoWeb) | 网页版与网页插件，在浏览器中直接观看 | [Chrome](https://ilikevideo.github.io/HongGuoWeb/#chrome) · [Edge](https://ilikevideo.github.io/HongGuoWeb/#edge) · [360 浏览器](https://ilikevideo.github.io/HongGuoWeb/#browser-360) · [QQ 浏览器](https://ilikevideo.github.io/HongGuoWeb/#qq) · [UC 电脑版](https://ilikevideo.github.io/HongGuoWeb/#uc) · [星愿浏览器](https://ilikevideo.github.io/HongGuoWeb/#twinkstar) · [夸克电脑版](https://ilikevideo.github.io/HongGuoWeb/#quark) |
+| [红果PC](https://github.com/ILikeVideo/HongGuoPC) | 电脑安装版，支持 Windows、macOS、Ubuntu | [Windows](https://ilikevideo.github.io/HongGuoPC/#windows) · [macOS · Apple 芯片](https://ilikevideo.github.io/HongGuoPC/#macos) · [macOS · Intel](https://ilikevideo.github.io/HongGuoPC/#macos) · [Ubuntu](https://ilikevideo.github.io/HongGuoPC/#ubuntu) |
+| [红果Mobile](https://github.com/ILikeVideo/HongGuoMobile) | 手机和平板，Android 安装包、iPhone／iPad 主屏幕网页 | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) |
+| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | 电视及电视盒子，支持 Android TV、三星 Tizen、LG webOS | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) |
 <!-- hongguo-platform-navigation:end -->
 
 **[产品介绍与安装教程](https://ilikevideo.github.io/HongGuoWeb/)** · **[直接打开网页版](https://hongguo-desktop-client.pages.dev/app/)** · [版本下载](https://github.com/ILikeVideo/HongGuoWeb/releases)
@@ -25,6 +25,7 @@
 | QQ 浏览器 | [兼容安装 · QQ 浏览器电脑版](https://ilikevideo.github.io/HongGuoWeb/#qq) |
 | UC 电脑版 | [兼容安装 · UC 电脑浏览器](https://ilikevideo.github.io/HongGuoWeb/#uc) |
 | 星愿浏览器 | [兼容安装 · 星愿电脑浏览器](https://ilikevideo.github.io/HongGuoWeb/#twinkstar) |
+| 夸克电脑版 | [电脑浏览器 · 按当前版本提供的扩展入口安装](https://ilikevideo.github.io/HongGuoWeb/#quark) |
 
 <a id="chrome"></a>
 ### Chrome
@@ -97,6 +98,18 @@
 [下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
 
 适用于支持本地扩展安装的新版电脑浏览器。若提示版本不兼容，请先更新浏览器，或使用 Chrome / Edge。
+
+<a id="quark"></a>
+### 夸克电脑版
+
+1. 使用新版夸克电脑版，下载网页启动器 ZIP 并解压，保留包含 manifest.json 的完整文件夹。
+2. 从工具栏的插件入口或右上角菜单进入插件／扩展管理。
+3. 若管理页提供“开发者模式”和“加载已解压的扩展程序”，开启后选择上述文件夹。
+4. 安装后固定红果图标，点击打开观看页面；若当前版本没有本地扩展加载入口，可直接打开网页版，或使用 Chrome／Edge 安装。
+
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+
+本教程面向夸克电脑版；手机夸克可打开网页版，不使用电脑扩展安装包。
 
 ## 日常使用
 
