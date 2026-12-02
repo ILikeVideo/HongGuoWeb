@@ -1,0 +1,12 @@
+{
+  "repository": "ILikeVideo/HongGuoWeb",
+  "packages": [
+    {
+      "fileName": "hongguo-web-launcher-1.0.1.zip",
+      "platform": "browser-extension",
+      "arch": "universal",
+      "bytes": 159496,
+      "sha256": "235c8752044f6d9ec753d3d704491386fdba4abb9b8b05ecdbc31db68ff2e9c1"
+    }
+  ]
+}
