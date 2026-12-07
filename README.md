@@ -15,7 +15,7 @@
 
 ## 下载与安装
 
-网页持续更新 · 启动器 1.0.1。请按浏览器选择安装教程，不要下载 GitHub 的 Source code 作为安装程序。
+网页持续更新 · 启动器 1.0.2。请按浏览器选择安装教程，不要下载 GitHub 的 Source code 作为安装程序。
 
 | 浏览器 | 安装方式与教程 |
 |---|---|
@@ -35,7 +35,7 @@
 3. 开启“开发者模式”，选择“加载已解压的扩展程序”，选中包含 manifest.json 的文件夹。
 4. 固定工具栏中的红果图标，点击后打开观看页面。安装后保留已加载的文件夹。
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
 
 网页日常更新无需重装扩展。也可以直接收藏网页版地址，无需安装。
 
@@ -47,7 +47,7 @@
 3. 开启“开发者模式”，选择“加载已解压的扩展程序”，选中包含 manifest.json 的文件夹。
 4. 固定工具栏中的红果图标，点击后打开观看页面。安装后保留已加载的文件夹。
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
 
 首次安装请在扩展管理页开启“开发人员模式”。
 
@@ -59,7 +59,7 @@
 3. 开启“开发者模式”，选择“加载已解压的扩展程序”，选中包含 manifest.json 的文件夹。
 4. 固定工具栏中的红果图标，点击后打开观看页面。安装后保留已加载的文件夹。
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
 
 适用于支持本地扩展安装的新版电脑浏览器。若提示版本不兼容，请先更新浏览器，或使用 Chrome / Edge。
 
@@ -71,7 +71,7 @@
 3. 开启“开发者模式”，选择“加载已解压的扩展程序”，选中包含 manifest.json 的文件夹。
 4. 固定工具栏中的红果图标，点击后打开观看页面。安装后保留已加载的文件夹。
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
 
 适用于支持本地扩展安装的新版电脑浏览器。若提示版本不兼容，请先更新浏览器，或使用 Chrome / Edge。
 
@@ -83,7 +83,7 @@
 3. 开启“开发者模式”，选择“加载已解压的扩展程序”，选中包含 manifest.json 的文件夹。
 4. 固定工具栏中的红果图标，点击后打开观看页面。安装后保留已加载的文件夹。
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
 
 适用于支持本地扩展安装的新版电脑浏览器。若提示版本不兼容，请先更新浏览器，或使用 Chrome / Edge。
 
@@ -95,7 +95,7 @@
 3. 开启“开发者模式”，选择“加载已解压的扩展程序”，选中包含 manifest.json 的文件夹。
 4. 固定工具栏中的红果图标，点击后打开观看页面。安装后保留已加载的文件夹。
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
 
 适用于支持本地扩展安装的新版电脑浏览器。若提示版本不兼容，请先更新浏览器，或使用 Chrome / Edge。
 
@@ -107,7 +107,7 @@
 3. 若管理页提供“开发者模式”和“加载已解压的扩展程序”，开启后选择上述文件夹。
 4. 安装后固定红果图标，点击打开观看页面；若当前版本没有本地扩展加载入口，可直接打开网页版，或使用 Chrome／Edge 安装。
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.1/hongguo-web-launcher-1.0.1.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
 
 本教程面向夸克电脑版；手机夸克可打开网页版，不使用电脑扩展安装包。
 
@@ -118,3 +118,5 @@
 - **继续上次的精彩**：查看历史、收藏与点赞，登录本人账号后使用账号片单。
 
 本仓库提供产品介绍、安装教程与可分发安装包。账号信息与个人记录请勿提交到公开 Issue；使用反馈请附上系统、版本和具体操作。
+
+更新网页启动器：关闭电脑版标签页，将新版 ZIP 覆盖到原目录，再到扩展管理页点击“重新加载”。原有网页增强插件无需更新。
