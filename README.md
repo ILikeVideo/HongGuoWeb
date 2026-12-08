@@ -34,7 +34,7 @@
 | 观看方式 | 入口 | 怎么使用 |
 |---|---|---|
 | **直接网页播放** | **[打开 PC 网页版](https://hongguo-desktop-client.pages.dev/app/)** | 无需安装插件，打开即可观看，也可以收藏网址。 |
-| **安装网页插件** | **[下载网页插件](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)** · [查看安装教程](https://hongguoweb.curatedlifefinds.com/#install) | 按下方浏览器教程安装，之后点击工具栏红果图标进入同一网页版。 |
+| **安装网页插件** | **[下载网页插件](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)** · [查看安装教程](https://hongguoweb.curatedlifefinds.com/#install) | 按下方浏览器教程安装，之后点击工具栏红果图标进入同一网页版。 |
 
 想安装独立的电脑客户端？访问 **[红果PC介绍官网](https://hongguopc.curatedlifefinds.com/)**，选择 Windows、macOS 或 Ubuntu 版本。
 <!-- hongguo-viewing-options:end -->
@@ -43,7 +43,7 @@
 
 
 
-网页持续更新 · 启动器 1.0.2。请按浏览器选择安装教程，不要下载 GitHub 的 Source code 作为安装程序。
+网页持续更新 · 启动器 1.0.3。请按浏览器选择安装教程，不要下载 GitHub 的 Source code 作为安装程序。
 
 
 
@@ -83,7 +83,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)
 
 
 
@@ -107,7 +107,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)
 
 
 
@@ -131,7 +131,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)
 
 
 
@@ -155,7 +155,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)
 
 
 
@@ -179,7 +179,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)
 
 
 
@@ -203,7 +203,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)
 
 
 
@@ -227,7 +227,7 @@
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.2/hongguo-web-launcher-1.0.2.zip)
+[下载安装包](https://github.com/ILikeVideo/HongGuoWeb/releases/download/v1.0.3/hongguo-web-launcher-1.0.3.zip)
 
 
 
